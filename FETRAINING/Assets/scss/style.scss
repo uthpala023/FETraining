@@ -1,0 +1,47 @@
+/*=============  Vendor style   ================================*/
+@import "./vendor/bootstrap";
+@import "./vendor/fontawesome";
+
+
+
+/*=================  base scss  ================================*/
+@import "./base/fonts";
+@import "./base/var";
+@import "./base/function";
+@import "./base/mixin";
+@import "./base/base";
+
+
+/*============= Component style ================================*/
+
+
+@import "./components/banner-carousel";
+@import "./components/footer";
+@import "./components/banner-video";
+@import "./components/header";
+@import "./components/banner-with-image";
+@import "./components/home-design";
+@import "./components/card-teaser";
+@import "./components/hero-banner";
+@import "./components/cards";
+@import "./components/popupmodal";
+@import "./components/success-stories-banner";
+@import "./components/table";
+@import "./components/fifty-fifty-teaser";
+@import "./components/card-grid";
+@import "./components/bg-design";
+@import "./components/popupmodal";
+@import "./components/success-stories-banner";
+@import "./components/quesionnaire.scss";
+@import "./components/article-card";
+@import "./components/profile-card";
+@import "./components/teaser-with-bg-image";
+@import "./components/masonry-layout";
+@import "./components/list";
+@import "./components/project-leads";
+@import "./components/home-quote";@import "./components/home-container";
+
+@import "./components/newfooter";
+@import "./components/aem-card";
+@import "./components/profile-banner";
+@import "./components/norc-education";
